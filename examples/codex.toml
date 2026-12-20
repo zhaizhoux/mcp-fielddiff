@@ -1,0 +1,7 @@
+[mcp_servers.docs]
+command = "uvx"
+args = ["docs-demo"]
+
+[mcp_servers.search]
+url = "https://example.org/mcp"
+enabled = false

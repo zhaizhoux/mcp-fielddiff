@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "docs": { "type": "stdio", "command": "uvx", "args": ["docs-demo", "--offline"] }
+  }
+}

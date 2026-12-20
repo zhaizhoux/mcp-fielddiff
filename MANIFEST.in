@@ -1,0 +1,2 @@
+include examples/*.json examples/*.toml
+include tests/test_fielddiff.py

@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "docs": { "command": "uvx", "args": ["docs-demo", "--offline"] },
+    "search": { "type": "http", "url": "https://example.org/mcp" }
+  }
+}
